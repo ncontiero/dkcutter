@@ -154,7 +154,7 @@ const templateSchema = z
     }
     return val;
   })
-  .refine((val) => finalUrlValidator.safeParse(val).success, {
+  .refine((val) => finalUrlValidator.validate(val), {
     error:
       "Template must be a valid repository URL or a recognized shorthand (e.g., gh:user/repo).",
   });
