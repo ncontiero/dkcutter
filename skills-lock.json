@@ -1,52 +1,34 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
     "cac": {
       "source": "cacjs/cac",
       "sourceType": "github",
       "skillPath": "skills/cac/SKILL.md",
-      "computedHash": "6715eafbf13737b8d49613c98f95b4e3ba6a7ac1486123170b04bcfcd12fecd4"
+      "computedHash": "84c43825ee0c33cf56acfdc6e95e51aff3edce9ea695b1c6c7404d3075c379a7"
     },
     "dkcutter": {
       "source": ".",
       "sourceType": "local",
-      "computedHash": "5a5c0f38ee59099f4d996178bf7097bf6ed15ec1d8d512bd4e911db5efed5b19"
-    },
-    "rspress-best-practices": {
-      "source": "rstackjs/agent-skills",
-      "sourceType": "github",
-      "skillPath": "skills/rspress-best-practices/SKILL.md",
-      "computedHash": "6aa7f74c6f1d0ae1f000d412c068a17023269192a056c84f8ffcae561c2e2a12"
-    },
-    "rspress-description-generator": {
-      "source": "rstackjs/agent-skills",
-      "sourceType": "github",
-      "skillPath": "skills/rspress-description-generator/SKILL.md",
-      "computedHash": "9110d9e13d1e9ebb4a6a09fcbf07c97afa5af92bcc58440bb13b54728a3c8192"
-    },
-    "rspress-docs-generator": {
-      "source": "rstackjs/agent-skills",
-      "sourceType": "github",
-      "skillPath": "skills/rspress-docs-generator/SKILL.md",
-      "computedHash": "ac15a47048425a68fc671cf3754eef2b857e41db08354d09deb98f3bed1d6a1d"
+      "computedHash": "8b318f107503ef2028f79bda30a82f4af0f4095277a4867fc4e4f5a6f4591ff1"
     },
     "turborepo": {
       "source": "vercel/turborepo",
       "sourceType": "github",
       "skillPath": "skills/turborepo/SKILL.md",
-      "computedHash": "c83a6ff75c62092f71da91408164ed3426f11749b032fd23ecc855e27c2fb538"
+      "computedHash": "49bb6427015253ce5d93f15dfa6c9ade3f8528f0fbe54769b6da1e1458f058d4"
     },
     "vitest": {
       "source": "pproenca/dot-skills",
       "sourceType": "github",
       "skillPath": "skills/.curated/vitest/SKILL.md",
-      "computedHash": "2432cb7f9099423fb3768a925fa95d7f8a6dc56c76eaded47472f558bff7139e"
+      "computedHash": ""
     },
     "zod": {
       "source": "pproenca/dot-skills",
       "sourceType": "github",
       "skillPath": "skills/.curated/zod/SKILL.md",
-      "computedHash": "c69b5133b65643317236707f2cd3e521b4fc6e5ee5fd6c6c00cf62a37dfd0144"
+      "computedHash": ""
     }
   }
 }
