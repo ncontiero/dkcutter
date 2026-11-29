@@ -5,7 +5,8 @@
       "source": "cacjs/cac",
       "sourceType": "github",
       "skillPath": "skills/cac/SKILL.md",
-      "computedHash": "84c43825ee0c33cf56acfdc6e95e51aff3edce9ea695b1c6c7404d3075c379a7"
+      "computedHash": "84c43825ee0c33cf56acfdc6e95e51aff3edce9ea695b1c6c7404d3075c379a7",
+      "commit": "16499bfe8f05dfd5329c746df16f259aba3bdbbb"
     },
     "dkcutter": {
       "source": ".",
@@ -16,19 +17,22 @@
       "source": "vercel/turborepo",
       "sourceType": "github",
       "skillPath": "skills/turborepo/SKILL.md",
-      "computedHash": "49bb6427015253ce5d93f15dfa6c9ade3f8528f0fbe54769b6da1e1458f058d4"
+      "computedHash": "49bb6427015253ce5d93f15dfa6c9ade3f8528f0fbe54769b6da1e1458f058d4",
+      "commit": "a014c81584144e330419fcae6c7298a3e795ae46"
     },
     "vitest": {
       "source": "pproenca/dot-skills",
       "sourceType": "github",
       "skillPath": "skills/.curated/vitest/SKILL.md",
-      "computedHash": ""
+      "computedHash": "24f7ef8748e62c7c883ec8fbcab1ee4fe9bb7ae4d61fe5caf6525348b5b39792",
+      "commit": "cf93c57cac89d6fc3e4194686000411567f5caf3"
     },
     "zod": {
       "source": "pproenca/dot-skills",
       "sourceType": "github",
       "skillPath": "skills/.curated/zod/SKILL.md",
-      "computedHash": ""
+      "computedHash": "0dda8a9c32affa99f4981924798d7399f0f5bd3ecc37910cfc4b05f260f442cd",
+      "commit": "cf93c57cac89d6fc3e4194686000411567f5caf3"
     }
   }
 }
