@@ -28,7 +28,8 @@
     "dkcutter": "./dist/cli.mjs"
   },
   "files": [
-    "dist"
+    "dist",
+    "skills"
   ],
   "publishConfig": {
     "access": "public"
@@ -37,7 +38,7 @@
     "build": "tsdown",
     "start": "node dist/cli.mjs",
     "dev": "tsdown --watch",
-    "clean": "git clean -xdf dist .turbo node_modules",
+    "clean": "git clean -xdf dist skills .turbo node_modules",
     "lint": "eslint .",
     "lint:fix": "pnpm lint --fix",
     "typecheck": "tsc --noEmit",

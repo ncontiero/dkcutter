@@ -130,5 +130,6 @@ dist
 .pnp.*
 
 apps/docs/doc_build
+packages/dkcutter/skills
 .turbo
 .vercel

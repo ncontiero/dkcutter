@@ -3,7 +3,8 @@
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
-      "outputs": ["dist/**", "doc_build/**"],
+      "inputs": ["$TURBO_DEFAULT$", "$TURBO_ROOT$/skills/**"],
+      "outputs": ["dist/**", "doc_build/**", "skills/**"],
       "description": "Builds the project and generates documentation."
     },
     "clean": {

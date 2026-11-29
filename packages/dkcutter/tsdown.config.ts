@@ -7,4 +7,6 @@ export default defineConfig({
   format: ["esm"],
   minify: true,
   exports: true,
+  clean: ["dist", "skills"],
+  copy: [{ from: "../../skills/dkcutter", to: "skills" }],
 });
