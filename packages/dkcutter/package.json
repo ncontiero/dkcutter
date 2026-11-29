@@ -45,28 +45,28 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@clack/prompts": "^1.9.0",
-    "ansis": "^4.5.0",
-    "cac": "^7.1.1",
-    "isbinaryfile": "^6.0.0",
-    "lilconfig": "^3.1.5",
-    "nunjucks": "^3.2.4",
-    "semver": "^7.8.6",
-    "tinyexec": "^1.4.0",
-    "tinyglobby": "^0.2.17",
-    "tsx": "^4.23.15",
-    "zod": "^4.6.7"
+    "@clack/prompts": "catalog:prod",
+    "ansis": "catalog:prod",
+    "cac": "catalog:prod",
+    "isbinaryfile": "catalog:prod",
+    "lilconfig": "catalog:prod",
+    "nunjucks": "catalog:prod",
+    "semver": "catalog:prod",
+    "tinyexec": "catalog:prod",
+    "tinyglobby": "catalog:prod",
+    "tsx": "catalog:prod",
+    "zod": "catalog:prod"
   },
   "devDependencies": {
-    "@ncontiero/eslint-config": "8.6.2",
-    "@types/node": "26.6.11",
-    "@types/nunjucks": "3.2.6",
-    "@types/semver": "7.8.0",
-    "@typescript/native": "npm:typescript@7.0.2",
-    "eslint": "10.15.0",
-    "tsdown": "0.23.7",
-    "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vitest": "5.1.2"
+    "@ncontiero/eslint-config": "catalog:dev",
+    "@types/node": "catalog:dev",
+    "@types/nunjucks": "catalog:dev",
+    "@types/semver": "catalog:dev",
+    "@typescript/native": "catalog:dev",
+    "eslint": "catalog:dev",
+    "tsdown": "catalog:dev",
+    "typescript": "catalog:dev",
+    "vitest": "catalog:dev"
   },
   "engines": {
     "node": "^22.3.0 || >=24.0.0"

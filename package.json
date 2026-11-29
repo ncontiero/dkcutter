@@ -32,21 +32,25 @@
     "pre-commit": "lint-staged"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
-    "@ncontiero/changelog-github": "3.1.0",
-    "@ncontiero/eslint-config": "8.6.2",
-    "@typescript/native": "npm:typescript@7.0.2",
-    "cspell-ban-words": "0.0.4",
+    "@changesets/cli": "catalog:dev",
+    "@commitlint/cli": "catalog:dev",
+    "@commitlint/config-conventional": "catalog:dev",
+    "@ncontiero/changelog-github": "catalog:dev",
+    "@ncontiero/eslint-config": "catalog:dev",
+    "@typescript/native": "catalog:dev",
+    "cspell-ban-words": "catalog:dev",
     "dkcutter": "workspace:*",
-    "eslint": "10.15.0",
-    "husky": "9.1.7",
-    "lint-staged": "17.6.2",
-    "turbo": "2.11.13",
-    "typescript": "npm:@typescript/typescript6@6.0.2"
+    "eslint": "catalog:dev",
+    "husky": "catalog:dev",
+    "lint-staged": "catalog:dev",
+    "turbo": "catalog:dev",
+    "typescript": "catalog:dev"
   },
   "lint-staged": {
-    "*": ["pnpm check:spell lint --no-must-find-files --file", "pnpm check:case", "eslint --fix"]
+    "*": [
+      "pnpm check:spell lint --no-must-find-files --file",
+      "pnpm check:case",
+      "eslint --fix"
+    ]
   }
 }
