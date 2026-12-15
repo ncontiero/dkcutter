@@ -1,5 +1,15 @@
 # dkcutter
 
+## 7.1.0
+
+### Minor Changes
+
+- [`fcd03cb`](https://github.com/ncontiero/dkcutter/commit/fcd03cbcb85dd9fdd99024853dd73c23bb934614) - feat: ship `dkcutter` agent skill with the npm package
+
+### Patch Changes
+
+- [`5417e33`](https://github.com/ncontiero/dkcutter/commit/5417e33a008e26b2172194e825d1919b22f17e80) - refactor: use zod `.validate()` for template URL check
+
 ## 7.0.2
 
 ### Patch Changes
